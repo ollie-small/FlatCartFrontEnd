@@ -1,0 +1,5 @@
+When editing, if you confirm with no changes when purchased -> validation error, this should be allowed, cause no changes
+When adding item, current user chould be selected be default only (currently no one is selected), and then error message when confirmed with no splits should be, this item should be required by at least one person (at the moment it says at least user must be required in the split, which is confusing if adding item for yourself)
+I got the system into a weird state, im unsure what exactly caused it but i had a list with 3 members, at some point all of them left and rejoined, adn then when i add an item there is no option to select who to split between. I think somehow the list of available people to split got empty, due to them leaving and joining again, but note that members is fine, so we can find the members somehow, just not when trying to split for some reason?
+When showing splits, doesnt show archiver members, in the item iteself
+After leaving list, backend shows attempts from a user to acesss a list they cant, is this user that left trying to access the lift before getting redirected or something?
